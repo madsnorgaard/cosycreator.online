@@ -17,7 +17,7 @@
     "@unhead/vue": "^3.4.3",
     "@vueuse/nuxt": "^15.0.0",
     "nuxt": "^4.6.4",
-    "nuxt-og-image": "^7.0.7",
+    "nuxt-og-image": "^7.2.1",
     "unhead": "^3.4.3",
     "vue": "^3.5.45",
     "vue-router": "^4.6.5"
