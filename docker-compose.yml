@@ -23,6 +23,7 @@ services:
       - traefik.enable=false
 
   cosycreator_payload:
+    mem_limit: 1g
     build:
       context: ./backend
       dockerfile: Dockerfile
@@ -69,6 +70,7 @@ services:
       - traefik.http.services.cosycreator_payload.loadbalancer.server.port=3001
 
   cosycreator_nuxt:
+    mem_limit: 1g
     build:
       context: ./frontend
       dockerfile: Dockerfile
