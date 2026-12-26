@@ -55,7 +55,7 @@ export default defineNuxtConfig({
         {
           defer: true,
           'data-domain': 'cosycreator.online',
-          src: 'https://analytics.theazanianprepper.online/js/script.file-downloads.hash.outbound-links.js',
+          src: 'https://analytics.madsnorgaard.net/js/script.file-downloads.hash.outbound-links.js',
         },
         {
           innerHTML: "window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }",
@@ -85,11 +85,11 @@ export default defineNuxtConfig({
         'Permissions-Policy':        'camera=(), microphone=(), geolocation=()',
         'Content-Security-Policy': [
           "default-src 'self'",
-          "script-src 'self' 'unsafe-inline' https://analytics.theazanianprepper.online",
+          "script-src 'self' 'unsafe-inline' https://analytics.madsnorgaard.net https://analytics.theazanianprepper.online",
           "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
           "font-src 'self' https://fonts.gstatic.com",
           "img-src 'self' data: https:",
-          "connect-src 'self' https://analytics.theazanianprepper.online",
+          "connect-src 'self' https://analytics.madsnorgaard.net https://analytics.theazanianprepper.online",
           "frame-ancestors 'none'",
           "base-uri 'self'",
           "form-action 'self'",
